@@ -1,0 +1,35 @@
+- first_name: "manjunath"
+  last_name: "atloori"
+  dob: 01-01-01
+  # "-" is a list
+  address:
+  - type: "temparary"
+    door_no: 57-746
+    city: hydarabad
+
+  - type: "permanent"
+    door_no: 57-746
+    city: hydarabad
+  
+  skills:
+    OS: Linux
+    IDE: vscode
+    CM: ansible
+
+- first_name: "ram"
+  last_name: "A"
+  dob: 01-01-01
+  # "-" is a list
+  address:
+  - type: "temparary"
+    door_no: 45-746
+    city: hydarabad
+
+  - type: "permanent"
+    door_no: 23-746
+    city: hydarabad
+  
+  skills:
+    OS: Linux
+    IDE: vscode
+    CM: ansible    

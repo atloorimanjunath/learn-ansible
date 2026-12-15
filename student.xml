@@ -1,0 +1,18 @@
+<student> 
+    <first_name>Manjunath</first_name>
+    <last_name>Atloori</last_name>
+    <dob>01-01-01</dob>
+    <addresses>
+        <address type="permanent">
+            <door_no>12-562</door_no>
+            <street_name>ramnagar</street_name>
+            <city>Hydrabad</city>
+        </address> 
+
+        <address type="temparary">
+            <door_no>12-564</door_no>
+            <street_name>ramnagar</street_name>
+            <city>Hydrabad</city>
+        </address>
+    </addresses> 
+</student>

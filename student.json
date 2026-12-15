@@ -1,0 +1,18 @@
+{
+    "first_name":"manjunath",
+    "last_name":"Atloori",
+    "dob":"01-01-01",
+    "addresses":[
+        {
+            "address":"temparary",
+            "door_no":"23-857",
+            "city":"hydrabad"
+        },
+        {
+            "address":"permanent",
+            "door_no":"23-857",
+            "city":"hydrabad"
+        }
+    ],
+    "skills":"Devops"
+}

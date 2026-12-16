@@ -1,0 +1,18 @@
+# read the variables form prompt
+- name: variables from prompt
+  hosts: local
+  connection: local
+  
+  vars_prompt:
+  - name: username
+    prompt: "Enter your username"
+    private: false
+
+  - name: password
+    prompt: "Enter your password"
+    private: false
+  
+  tasks:
+  - name: print username and password
+    debug:
+      msg: "username is {{username}} and password is {{password}}"

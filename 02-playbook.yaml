@@ -4,4 +4,4 @@
   tasks:
   - name: "print the hello world"
     ansible.builtin.debug:
-    msg: "In ansible debug is print module"
+      msg: "In ansible debug is print module"

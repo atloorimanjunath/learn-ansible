@@ -5,11 +5,19 @@
   - name: task1
     debug:
       msg: playbook1 and task1
+    
+  - name: task2
+    debug:
+      msg: playbook1 and task2
 
 - name: "PLAYBOOK2"
   hosts: local
   connection: local
   tasks:
+  - name: task1
+    debug:
+      msg: playbook2 and task1
+  
   - name: task2
     debug:
       msg: playbook2 and task2

@@ -10,7 +10,7 @@
 
   - name: password
     prompt: "Enter your password"
-    private: false
+    private: true
   
   tasks:
   - name: print username and password

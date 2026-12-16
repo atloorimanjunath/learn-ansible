@@ -3,7 +3,7 @@
   connection: local  # It will not expect credentials
   tasks: #tasks == modules == collections
   - name: "ping localhost"
-    ansible.builtin.ping:
+    ping:
 
 
 

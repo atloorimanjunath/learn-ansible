@@ -1,9 +1,9 @@
-- name: "ping demo"
-  hosts: localhost # target ansible server itself
-  connection: local  # It will not expect credentials
-  tasks: #tasks == modules == collections
-  - name: "ping localhost"
-    ansible.builtin.ping:
+#- name: "ping demo"
+ # hosts: localhost # target ansible server itself
+  #connection: local  # It will not expect credentials
+  #tasks: #tasks == modules == collections
+  #- name: "ping localhost"
+   # ansible.builtin.ping:
 
 
 - name: "ping demo local"

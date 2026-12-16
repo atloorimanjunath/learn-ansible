@@ -1,0 +1,6 @@
+- name: demo on inventory varibles
+  hosts: frontend
+  tasks:
+  - name: print the inventory vars
+    debug:
+      msg: Hi, I am learning {{ course }} and my trainer is {{ trainer }}, duration is {{ duration }}

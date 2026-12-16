@@ -5,5 +5,5 @@
   - course.yaml
   tasks:
   - name: print vars files
-    debug:
+    debug:      
       msg: Hi, I am learning {{ course }} and my trainer is {{ trainer }}, duration is {{ duration }}

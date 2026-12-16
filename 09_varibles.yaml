@@ -6,7 +6,7 @@
   vars_prompt:
   - name: username
     prompt: "Enter your username"
-    private: false
+    private: false  #Data displayes on screen or not then using private=true is hiding, false is show
 
   - name: password
     prompt: "Enter your password"

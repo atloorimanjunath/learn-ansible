@@ -1,0 +1,14 @@
+- name: demo on task level varibles
+  hosts: frontend
+  vars:
+    land: 50acr
+  tasks:
+  - name: print vars
+    debug:
+      msg: "I got {{land}} from my father"
+  - name: print vars again
+    vars:
+      land: 10acr
+    debug:
+      msg: "I got {{land}} from my father"
+

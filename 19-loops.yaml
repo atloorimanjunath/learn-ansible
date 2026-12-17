@@ -7,14 +7,15 @@
     - ram
     - praveen
   tasks:
-  # - name: print list in loop
-  #   debug:
-  #     msg: "{{ item }} server"
-  #   loop:
-  #   - linux
-  #   - docker
-  #   - git
-  #   - nginx
+  - name: print list in loop
+    debug:
+      msg: "{{ item }} server"
+    loop:
+    - linux
+    - docker
+    - git
+    - nginx
+
   - name: print the loop
     debug:
       msg: "Hi {{ item }}"

@@ -3,7 +3,7 @@
   connection: local
   vars:
     experience: "true"
-    skills: "linux, git, ansible, mysql"
+    skills: linux, git, ansible, mysql
   tasks:
   - name: print default varible
     debug:

@@ -1,6 +1,7 @@
 - name: check the os Family
   hosts: local
   connection: local
+  become: yes
   tasks:
   - name: check the os
     ansible.builtin.dnf:

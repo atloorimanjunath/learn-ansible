@@ -1,0 +1,24 @@
+- name : demo on data types
+  hosts: local
+  connection: local
+  vars:
+    course: "ansible" #str
+    duration: 10 #int or num
+    is_live_sessions: true #bool
+    skills: #list
+      -ansible
+      -linux
+      -git
+    more_details: #dictionary or may
+      name: sivakumar
+      moonths:4
+    extra_duration: 4.5 #flot
+  tasks:
+  - name: check data types
+    msg: |
+      couser: {{ course }} : {{ course | type_debug }}
+      duration: {{ duration }} : {{ duration | type_debug }}
+      live sessions: {{ is_live_sessions }} : {{ is_live_sessions | type_debug }}
+      skills: {{ skills }} : {{ skills | type_debug }}
+      more details: {{ more_details }} : {{ more_details | type_debug }}
+      extra duration: {{ extra_duration }} : {{ extra_duration | type_debug }}

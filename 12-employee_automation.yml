@@ -4,7 +4,11 @@
   vars:
     employee_name: "Manjunath"
     experience: 2
-    skills: "linux docker git ansible"
+    skills:
+    - linux
+    - docker
+    - git
+    - ansible
   tasks:
   - name: print the employee_name in uppercase #filters
     ansible.builtin.debug:
@@ -16,4 +20,4 @@
   - name: "ecperience check"
     debug:
       msg:"{{employee_name}} has {{ecperience}}.He is elgible for devops role "
-    when: "{{experience}} >= 2"
+    when: "2 >= {{experience}}"

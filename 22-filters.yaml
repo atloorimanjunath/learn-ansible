@@ -5,3 +5,7 @@
   - name: print default varible
     debug:
       msg: "{{ person_name | default('manju')}}"
+
+  - name: convert to string to bool
+    debug:
+      msg: "{{ person_name | bool }}"

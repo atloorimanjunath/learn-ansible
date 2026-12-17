@@ -1,7 +1,7 @@
 - name : demo on conditoion
   hosts: local
   connection: local
-  vars:
+  vars_prompt:
     name: number
     prompt: Enter your number
     praivate: false

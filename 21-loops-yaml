@@ -6,7 +6,6 @@
     packages:
     - {name: nginx, state: absent}
     - {name: htop, state: present}
-    - {name: mongodb, state: present}
     - {name: mysql, state: absent}
     - {name: mariadb-server, state: present}
   tasks:

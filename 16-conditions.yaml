@@ -2,14 +2,16 @@
   hosts: local
   connection: local
   vars:
-    given_num: 40
+    name: number
+    prompt: Enter your number
+    praivate: fals
   tasks:
   - name: check even 
     debug:
-      msg: "{{ given_num }} is even"
-    when: given_num % 2 ==0
+      msg: "{{ number }} is even"
+    when: number % 2 ==0
 
   - name: check odd
     debug:
-      msg: "{{ given_num }} is odd"
-    when: given_num % 2 !=0
+      msg: "{{ number }} is odd"
+    when: number % 2 !=0

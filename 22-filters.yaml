@@ -1,6 +1,8 @@
 - name: demo on filters/functions
   hosts: local
   connection: local
+  vars:
+    experience: "true"
   tasks:
   - name: print default varible
     debug:
@@ -8,4 +10,4 @@
 
   - name: convert to string to bool
     debug:
-      msg: "{{ person_name | bool }}"
+      msg: "{{ experience | bool }}"

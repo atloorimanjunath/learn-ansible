@@ -1,0 +1,17 @@
+- name: install packages
+  hosts: local
+  connection: local
+  become: yes
+  vars:
+    packages:
+    - {name: nginx, state: absent}
+    - {name: htop, state: present}
+    - {name: mongodb, state: present}
+    - {name: mysql, state: absent}
+    - {name: mariadb-server, state: present}
+  tasks:
+  - name: install packages
+    package:
+      name: "{{ item.name }}"
+      state: "{{ item.state }}"
+    loop: "{{ packages }}"

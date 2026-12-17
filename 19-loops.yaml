@@ -17,4 +17,4 @@
   - name: print the loop
     debug:
       msg: "Hi {{ item }}"
-    loop: vars
+    loop: {{vars}}

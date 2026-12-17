@@ -4,4 +4,4 @@
   tasks:
   - name: print default varible
     debug:
-      msg: "{{ person_name }}"
+      msg: "{{ person_name | default('manju')}}"

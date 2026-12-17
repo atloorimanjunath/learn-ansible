@@ -5,3 +5,7 @@
   - name: check the roboshop user
     command: id roboshop
     register: user_output
+
+  - name: print the output 
+    debug:
+      msg: "{{ user_output }}"

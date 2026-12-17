@@ -4,8 +4,8 @@
   tasks:
   - name: check the os
     debug:
-      msg: "This is Readhat os"
-    when: ansible_facts.os_family == "Readhat"
+      msg: "This is Redhat os"
+    when: ansible_facts.os_family == "RedHat"
   
   - name: check the os
     debug:

@@ -1,7 +1,7 @@
 - name: create user
   hosts: local
   connection: local
-  #become: yes
+  become: yes
   tasks: 
   - name: check the roboshop user
     command: id roboshop

@@ -2,9 +2,9 @@
   hosts: local
   connection: local
   vars:
-  - manju
-  - ram
-  - praveen
+  - {name: manju}
+  - {name: ram}
+  - {name: praveen}
   tasks:
   # - name: print list in loop
   #   debug:
@@ -17,4 +17,4 @@
   - name: print the loop
     debug:
       msg: "Hi {{ item }}"
-    loop: {{vars}}
+    loop: vars

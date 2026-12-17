@@ -2,12 +2,12 @@
   hosts: local
   connection: local
   tasks:
-  - name: Readhat os or not
+  - name: check the os
     debug:
       msg: "This is Readhat os"
-    when: "ansible_facts.os_family == Readhat"
+    when: ansible_facts.os_family == "Readhat"
   
-  - name: Readhat os or not
+  - name: check the os
     debug:
-      msg: "This is Readhat os"
-    when: "ansible_facts.os_family == Debian"
+      msg: "This is Debian os"
+    when: ansible_facts.os_family == "Debian"

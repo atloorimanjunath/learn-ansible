@@ -4,11 +4,7 @@
   vars:
     employee_name: "Manjunath"
     experience: 2
-    skills:
-    - linux
-    - git
-    - docker
-    - ansible
+    skills: "linux docker git ansible"
   tasks:
   - name: print the employee_name in uppercase #filters
     ansible.builtin.debug:

@@ -12,12 +12,14 @@
   tasks:
   - name: print the employee_name in uppercase #filters
     ansible.builtin.debug:
-      msg: "{{employee_name | upper}}"
+      msg: "{{ employee_name | upper }}"
+
   - name: pritn the skills in loop
     debug:
-      msg: "{{item}}"
-    loop: "{{skills}}"
-  - name: "ecperience check"
+      msg: "{{ item }}"
+    loop: "{{ skills }}"
+
+  - name: "experience check"
     debug:
-      msg: "{{employee_name}} has {{experience}}.He is elgible for devops role "
-    when: "2 >= {{experience}}"
+      msg: "{{ employee_name }} is elgible for devops role "
+    when: experience >= 2

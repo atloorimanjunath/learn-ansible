@@ -5,9 +5,9 @@
   - name: Readhat os or not
     debug:
       msg: "This is Readhat os"
-    when: "{{ansible_facts.os_family}} == 'Readhat'"
+    when: "ansible_facts.os_family == Readhat"
   
   - name: Readhat os or not
     debug:
       msg: "This is Readhat os"
-    when: "{{ansible_facts.os_family}} == 'Debian'"
+    when: "ansible_facts.os_family == Debian"

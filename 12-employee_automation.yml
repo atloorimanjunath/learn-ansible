@@ -1,0 +1,23 @@
+- name: employee details
+  hosts: local
+  connection: local
+  vars:
+    employee_name: "Manjunath"
+    experience: 2
+    skills:
+    - linux
+    - git
+    - docker
+    - ansible
+  tasks:
+  - name: print the employee_name in uppercase #filters
+    ansible.builtin.debug:
+      msg: "{{employee_name | upper}}"
+  - name: pritn the skills in loop
+    debug:
+      msg:  "{{item}}"
+    loop: "{{skills}}"
+  - name: "ecperience check"
+    debug:
+      msg:"{{employee_name}} has {{ecperience}}.He is elgible for devops role "
+    when: "{{experience}} >= 2"

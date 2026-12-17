@@ -18,4 +18,4 @@
   - name: print the loop
     debug:
       msg: "Hi {{ item }}"
-    loop: student_name
+    loop: "{{ student_name }}"

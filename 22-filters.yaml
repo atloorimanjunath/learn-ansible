@@ -15,4 +15,4 @@
   
   - name: string convert to list
     debug:
-      msg: "{{ experience | split(',') }}"
+      msg: "{{ skills | split(',') }}"

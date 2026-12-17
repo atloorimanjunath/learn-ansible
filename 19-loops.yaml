@@ -1,12 +1,20 @@
 - name: demo on loops
   hosts: local
   connection: local
+  vars:
+  - manju
+  - ram
+  - praveen
   tasks:
-  - name: print list in loop
+  # - name: print list in loop
+  #   debug:
+  #     msg: "{{ item }} server"
+  #   loop:
+  #   - linux
+  #   - docker
+  #   - git
+  #   - nginx
+  - name: print the loop
     debug:
-      msg: "{{ item }} server"
-    loop:
-    - linux
-    - docker
-    - git
-    - nginx
+      msg: "Hi {{ item }}"
+    loop: vars

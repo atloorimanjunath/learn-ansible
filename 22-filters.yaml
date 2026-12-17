@@ -8,6 +8,7 @@
      - Manjunath
      - Atloori
     upper_case: ansible
+    number: "34"
   tasks:
   - name: print default varible
     debug:
@@ -28,3 +29,7 @@
   - name: convert to uppercase
     debug:
       msg: " uppercase: {{ upper_case | upper }}"
+  
+   - name: string convert to int
+    debug:
+      msg: " convert to int: {{ number | int }}"

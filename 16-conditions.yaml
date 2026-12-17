@@ -1,0 +1,15 @@
+- name : demo on conditoion
+  hosts: local
+  connection: local
+  vars:
+    given_num: 40
+  tasks:
+  - name: check even 
+    debug:
+      msg: "{{ given_num }} is even"
+    when: given_num % 2 ==0
+
+  - name: check odd
+    debug:
+      msg: "{{ given_num }} is odd"
+    when: given_num % 2 !=0

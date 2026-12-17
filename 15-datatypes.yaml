@@ -11,7 +11,7 @@
       -git
     more_details: #dictionary or may
       name: sivakumar
-      moonths:4
+      months: 4
     extra_duration: 4.5 #flot
   tasks:
   - name: check data types

@@ -23,7 +23,7 @@
   - name: print the vars name
     debug:
       msg:    
-      - "servrname: {{ server_name }} is:{{ server_name | type_debug }} -- type"  
+      - "servrname: {{ server_name }} is: {{ server_name | type_debug }} -- type"  
       - "port: {{ server_port }} is: {{ server_port | type_debug }} -- type"
       - "cpu: {{ cpu_usage }} is: {{ cpu_usage | type_debug }} -- type"
       - "status: {{ server_status }} is: {{ server_status | type_debug }} -- type"

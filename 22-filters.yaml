@@ -30,6 +30,6 @@
     debug:
       msg: " uppercase: {{ upper_case | upper }}"
   
-   - name: string convert to int
+  - name: string convert to int
     debug:
       msg: " convert to int: {{ number | int }}"

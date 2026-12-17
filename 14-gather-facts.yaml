@@ -1,0 +1,14 @@
+- name : gather facts
+  hosts: local
+  connection: local
+  tasks:
+  - name: print the gather facts
+    debug:
+      msg: |
+        "os family: {{ ansible_facts['os_family']}}" 
+        "ip v4: {{ ansible_facts['default_ipv4']['address']}}"
+        "dm 3: {{ ansible_facts['dm-3']['size']}}"
+
+
+#we have to retrive the data from objects or list anything
+#like usint . notation or [''] notation

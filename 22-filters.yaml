@@ -3,11 +3,16 @@
   connection: local
   vars:
     experience: "true"
+    skills: "linux, git, ansible, mysql"
   tasks:
   - name: print default varible
     debug:
       msg: "{{ person_name | default('manju')}}"
 
-  - name: convert to string to bool
+  - name: convert string to bool
     debug:
       msg: "{{ experience | bool }}"
+  
+  - name: string convert to list
+    debug:
+      msg: "{{ experience | split(',') }}"

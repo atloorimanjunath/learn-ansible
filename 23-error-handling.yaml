@@ -4,4 +4,4 @@
   tasks: 
   - name: check the roboshop user
     command: id roboshop
-    
+    register: user_output

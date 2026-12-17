@@ -22,4 +22,4 @@
   
   - name: join the names
     debug:
-      msg: " full name is: {{ names | join }}"
+      msg: " full name is: {{ names | join(' ') }}"

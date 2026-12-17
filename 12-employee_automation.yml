@@ -15,9 +15,9 @@
       msg: "{{employee_name | upper}}"
   - name: pritn the skills in loop
     debug:
-      msg:  "{{item}}"
+      msg: "{{item}}"
     loop: "{{skills}}"
   - name: "ecperience check"
     debug:
-      msg:"{{employee_name}} has {{experience}}.He is elgible for devops role "
+      msg: "{{employee_name}} has {{experience}}.He is elgible for devops role "
     when: "2 >= {{experience}}"

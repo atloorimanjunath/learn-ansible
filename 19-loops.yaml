@@ -16,5 +16,5 @@
   #   - nginx
   - name: print the loop
     debug:
-      msg: "Hi {{ item }}"
+      msg: "Hi {{ item.name }}"
     loop: vars

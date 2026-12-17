@@ -2,13 +2,14 @@
   hosts: local
   connection: local
   vars:
-    packages_name:
+    packages:
     - nginx
     - git
     - mysql
     - htop
   tasks:
   - name: install packages
-    debug:
-      msg: "{{ item }}"
-    loop: "{{ packages_name }}"
+    package:
+      name: "{{ item }}"
+      state: present
+    loop: "{{ packages }}"

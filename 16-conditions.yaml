@@ -9,9 +9,9 @@
   - name: check even 
     debug:
       msg: "{{ number }} is even"
-    when: number % 2 ==0
+    when: {{number}} % 2 ==0
 
   - name: check odd
     debug:
       msg: "{{ number }} is odd"
-    when: number % 2 !=0
+    when: {{number}} % 2 !=0

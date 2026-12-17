@@ -4,6 +4,9 @@
   vars:
     experience: "true"
     skills: linux, git, ansible, mysql
+    names:
+     - Manjunath
+     - Atloori
   tasks:
   - name: print default varible
     debug:
@@ -16,3 +19,7 @@
   - name: string convert to list
     debug:
       msg: " skills are: {{ skills | split(',') | trim }}"
+  
+  - name: join the names
+    debug:
+      msg: " full name is: {{ names | join }}"

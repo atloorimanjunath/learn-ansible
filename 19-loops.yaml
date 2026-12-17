@@ -2,9 +2,10 @@
   hosts: local
   connection: local
   vars:
-  - {name: manju}
-  - {name: ram}
-  - {name: praveen}
+    student_name:
+    - manju
+    - ram
+    - praveen
   tasks:
   # - name: print list in loop
   #   debug:
@@ -16,5 +17,5 @@
   #   - nginx
   - name: print the loop
     debug:
-      msg: "Hi {{ item.name }}"
-    loop: vars
+      msg: "Hi {{ item }}"
+    loop: student_name

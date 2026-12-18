@@ -11,9 +11,6 @@
     debug:
       msg: "{{ ec2_output }}"
 
-  - name: print redirections
-    hosts: local
-    connection: local
-    tasks: 
-    - name: redirections
-      command: ls -la > /tmp/file.test
+  
+  - name: redirections
+    command: ls -la > /tmp/file.test

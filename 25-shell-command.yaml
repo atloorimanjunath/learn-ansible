@@ -1,0 +1,6 @@
+- name: shell module and command module
+  hosts: local
+  connection: local
+  tasks:
+  - name: shell module and command module
+    command: ls -l

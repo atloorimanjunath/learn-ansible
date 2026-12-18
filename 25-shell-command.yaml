@@ -15,3 +15,8 @@
   - name: redirections
     #command: ls -la > /tmp/file.test
     shell: ls -la > /tmp/file.test
+    register: redirection_output
+  
+  - name: print the output
+    debug:
+      msg: "{{ redirection_output }}"

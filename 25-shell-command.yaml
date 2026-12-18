@@ -13,4 +13,5 @@
 
   
   - name: redirections
-    command: ls -la > /tmp/file.test
+    #command: ls -la > /tmp/file.test
+    shell: ls -la > /tmp/file.test

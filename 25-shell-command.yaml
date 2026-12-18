@@ -3,4 +3,4 @@
   connection: local
   tasks:
   - name: shell module and command module
-    command: ls -l
+    command: pwd

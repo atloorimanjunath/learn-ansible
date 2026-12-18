@@ -5,3 +5,8 @@
   - name: shell module and command module
     #command: cat /etc/passwd | grep roboshop
     shell: cat /etc/passwd | grep roboshop
+    register: ec2_output
+  
+  - name: print the output
+    debug:
+      msg: "{{ ec2_output }}"

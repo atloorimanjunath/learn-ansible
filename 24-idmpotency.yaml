@@ -6,8 +6,4 @@
   - name: create user
     ansible.builtin.user:
       name: roboshop #useradd roboshop in linux command
-      register: id_output
-  
-  - name: display user
-    debug:
-      msg: "{{ id_output }}"
+      

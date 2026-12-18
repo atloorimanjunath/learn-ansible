@@ -1,0 +1,7 @@
+- name: create user
+  hosts: local
+  connection: local
+  tasks:
+  - name: create user
+    ansible.builtin.user:
+     name: roboshop #useradd roboshop in linux command

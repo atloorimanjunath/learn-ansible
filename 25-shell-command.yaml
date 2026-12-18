@@ -3,4 +3,5 @@
   connection: local
   tasks:
   - name: shell module and command module
-    command: cat /etc/passwd | grep roboshop
+    #command: cat /etc/passwd | grep roboshop
+    shell: cat /etc/passwd | grep roboshop
